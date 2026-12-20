@@ -11,3 +11,4 @@ dotnet run --file SaveDemo.cs
 ```
 
 The program checks migration, current-format loading and rejection of an unknown version. It processes sample strings in memory and leaves the original save untouched. The example covers schema compatibility. Disk writes and recovery are outside its scope.
+Тест 2: PR силами агента.
